@@ -28,6 +28,7 @@ install(DIRECTORY
   config
   DESTINATION share/${PROJECT_NAME}
 )
+<<<<<<< HEAD
 
 install(PROGRAMS
   rover_bringup/depth_filter.py
@@ -36,4 +37,6 @@ install(PROGRAMS
 
 )
 
+=======
+>>>>>>> a6a05761bafe21a3cc7c8c8c1262a99347a80b05
 ament_package()
